@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>学童保育 出欠予定入力</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #f4f6f9; }
+    iframe { border: none; width: 100vw; height: 100dvh; height: 100vh; display: block; }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" allow="camera; microphone"></iframe>
+  <script>
+    const GAS_URL = "https://script.google.com/macros/s/AKfycbz5t6GKztRgTvMq-H1zoBIWbuNaUdSEOnq90nY94qeushXYhQpSXfCqje00bH2SMmC1/exec";
+    document.getElementById("appFrame").src = GAS_URL;
+  </script>
+</body>
+</html>
