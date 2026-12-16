@@ -26,12 +26,10 @@
 <body>
   <iframe id="appFrame" title="指導員専用メニュー"></iframe>
   <script>
-    // ※末尾に ?page=staff は付けず、/exec までを貼り付けてください
-    const GAS_BASE_URL = "https://hibarigakudou02-hub.github.io/gakudo/";
+    const GAS_BASE_URL = "https://script.google.com/macros/s/AKfycbz5t6GKztRgTvMq-H1zoBIWbuNaUdSEOnq90nY94qeushXYhQpSXfCqje00bH2SMmC1/exec";
     const frame = document.getElementById("appFrame");
     frame.src = GAS_BASE_URL + "?page=staff";
 
-    // GAS側からのページ移動リクエストを受け取って切り替える
     window.addEventListener("message", function(e) {
       if (e.data && e.data.type === "GAKUDO_NAV" && e.data.query) {
         frame.src = GAS_BASE_URL + e.data.query;
